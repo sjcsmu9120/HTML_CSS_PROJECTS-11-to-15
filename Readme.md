@@ -2,7 +2,7 @@
 
 html-css-projects-1:
 
-https://github.com/satyamjaysawal/HTML_CSS_PROJECTS-1-to-10
+https://github.com/shivamjaiswal/HTML_CSS_PROJECTS-1-to-10
 
 https://html-css-projects-1-eight.vercel.app/
 
@@ -64,7 +64,7 @@ https://html-css-projects-10.vercel.app/
 
 html-css-projects-11:
 
-https://github.com/satyamjaysawal/HTML_CSS_PROJECTS-11-to-15
+https://github.com/shivamjaiswal/HTML_CSS_PROJECTS-11-to-15
 
 https://html-css-projects-11.vercel.app/
 
